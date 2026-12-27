@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/fire_floor0",
+  "textures": {"fire": "theround:block/hacked_fire"}
+}

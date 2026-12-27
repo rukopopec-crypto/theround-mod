@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "theround:block/squire_bench_top",
+    "bottom": "theround:block/squire_bench_side",
+    "side": "theround:block/squire_bench_side"
+  }
+}

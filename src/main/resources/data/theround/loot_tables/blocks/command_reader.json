@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"theround:command_reader"}]}],"random_sequence":"theround:blocks/command_reader"}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "theround:block/command_reader", "y": 0},
+    "facing=east":  {"model": "theround:block/command_reader", "y": 90},
+    "facing=south": {"model": "theround:block/command_reader", "y": 180},
+    "facing=west":  {"model": "theround:block/command_reader", "y": 270}
+  }
+}

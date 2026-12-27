@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "theround",
+  "version": "${version}",
+  "name": "The Round",
+  "description": "3 команды (киллер/выживший/нейтрал), верстак оруженосца и причудливые вещицы.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["theround.TheRound"],
+    "client": ["theround.client.TheRoundClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
